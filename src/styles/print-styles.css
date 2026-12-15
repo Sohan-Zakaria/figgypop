@@ -1,0 +1,16 @@
+@media print {
+  nav,
+  footer,
+  .btn {
+    display: none;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+
+  a::after {
+    content: " (" attr(href) ")";
+  }
+}
